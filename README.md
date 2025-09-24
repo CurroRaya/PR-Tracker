@@ -1,15 +1,15 @@
-PR Tracker - Support
+Strength Tracker - Support
 
 Need help?
 
-For technical support or questions about the PR Tracker app, you can contact us at:
+For technical support or questions about the Strength Tracker app, you can contact us at:
 
 Email: curroraya@hotmail.com
 
 About the app
 
-Track your personal records without complications
+Break your limits with Strength Tracker
 
-PR Tracker makes recording your strength progress simple and motivating. Whether powerlifting, crossfit or strength training, log your lifts, visualize your evolution and celebrate every personal improvement.
+Strength Tracker makes recording and analyzing your strength progress simple and effective. Whether in CrossFit, weightlifting, or any strength training, log your exercises, break your personal records, and visualize your evolution with detailed charts.
 
-Current version 1.0
+Current version: 1.0
